@@ -35,8 +35,8 @@ export const PERSON = {
   name: "Atharva Honkhambe",
   fullName: "Atharva Ajay Honkhambe",
   initials: "AH",
-  role: "AI/ML Software Engineer",
-  focus: "LLM Infrastructure · Agentic AI · RAG Systems · Distributed Systems",
+  role: "Software Engineer",
+  focus: "Distributed Systems · Backend · ML Infrastructure · Quantitative Systems",
   email: "atharvahonkhambe@gmail.com",
   phone: "+91 72192 08748",
   location: "Pune, India — Open to Relocation",
@@ -45,7 +45,7 @@ export const PERSON = {
   leetcode: "https://leetcode.com/u/iatharva28",
   resumeUrl: "/resume.pdf",
   resumeFilename: "Atharva_Honkhambe_Resume.pdf",
-  bio: "AI/ML Software Engineer building production LLM infrastructure, agentic systems, and RAG at scale — from Kubernetes-hosted inference to red-teaming harnesses that catch policy failures before production.",
+  bio: "Software Engineer building production systems across backend, distributed data, ML infrastructure, and quantitative finance — from Kubernetes-hosted services and Spark/Flink pipelines to LLM inference platforms and options pricing engines.",
 };
 
 export const NAV_LINKS: NavLink[] = [
@@ -71,36 +71,6 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     skills: ["Python", "C++", "Java", "TypeScript", "Go", "SQL", "Bash"],
   },
   {
-    title: "AI / ML",
-    icon: Brain,
-    skills: [
-      "PyTorch",
-      "TensorFlow",
-      "Keras",
-      "Scikit-learn",
-      "Pandas",
-      "NumPy",
-      "SciPy",
-      "Statsmodels",
-      "JAX",
-    ],
-  },
-  {
-    title: "LLMs & Agentic AI",
-    icon: Cpu,
-    skills: [
-      "LangChain",
-      "LlamaIndex",
-      "RAG",
-      "Agentic AI",
-      "Vector Search",
-      "Prompt Engineering",
-      "Model Evaluation",
-      "MLflow",
-      "Constitutional AI",
-    ],
-  },
-  {
     title: "Backend Engineering",
     icon: Server,
     skills: [
@@ -114,14 +84,14 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     ],
   },
   {
-    title: "Frontend",
-    icon: Layers,
-    skills: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
-  },
-  {
     title: "Data & Distributed Systems",
     icon: LineChart,
     skills: ["Spark", "Kafka", "Flink", "Airflow", "Distributed Computing"],
+  },
+  {
+    title: "Databases",
+    icon: Database,
+    skills: ["PostgreSQL", "Redis", "MongoDB", "SQL", "NoSQL", "Vector DBs"],
   },
   {
     title: "Cloud & Infrastructure",
@@ -138,9 +108,40 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     ],
   },
   {
-    title: "Databases",
-    icon: Database,
-    skills: ["PostgreSQL", "Redis", "MongoDB", "SQL", "NoSQL", "Vector DBs"],
+    title: "Quant & Statistical Methods",
+    icon: LineChart,
+    skills: [
+      "Statistical Modeling",
+      "Hypothesis Testing",
+      "Monte Carlo Simulation",
+      "Time-Series Analysis",
+      "Options Pricing",
+      "Statistical Arbitrage",
+      "Order Book Analysis",
+    ],
+  },
+  {
+    title: "ML & Data Tooling",
+    icon: Brain,
+    skills: [
+      "PyTorch",
+      "TensorFlow",
+      "Scikit-learn",
+      "Pandas",
+      "NumPy",
+      "SciPy",
+      "Statsmodels",
+    ],
+  },
+  {
+    title: "LLM Tooling",
+    icon: Cpu,
+    skills: ["LangChain", "RAG", "Vector Search", "MLflow", "Model Evaluation"],
+  },
+  {
+    title: "Frontend",
+    icon: Layers,
+    skills: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
   },
   {
     title: "Tools & Platforms",
@@ -155,9 +156,9 @@ export const EXPERIENCE: ExperienceItem[] = [
     role: "Software Engineer",
     duration: "Oct 2024 — Jul 2025",
     location: "Remote",
-    technologies: ["Python", "GCP", "Kubernetes", "LangChain", "Spark", "Kafka", "MLflow", "Docker", "OAuth2"],
+    technologies: ["Python", "GCP", "Kubernetes", "Spark", "Kafka", "Docker", "OAuth2", "MLflow", "LangChain"],
     achievements: [
-      "Architected GCP LLM inference platforms on Kubernetes — low-latency, enterprise-scale model serving.",
+      "Architected GCP inference platforms on Kubernetes — low-latency, enterprise-scale model serving.",
       "Shipped production RAG and agentic workflows with LangChain, Spark, Kafka, and vector retrieval.",
       "Built secure microservices with OAuth2 + RBAC, containerized via Docker, deployed via CI/CD.",
       "Delivered MLflow evaluation frameworks and Power BI reporting for model governance.",
@@ -252,17 +253,6 @@ export const FEATURED_PROJECT: FeaturedProject = {
 
 export const PROJECTS: Project[] = [
   {
-    title: "AgriIntel — Multimodal Crop Intelligence Platform",
-    description:
-      "Multimodal RAG with Claude Vision and a GCP forecasting agent diagnosing 40+ crop diseases.",
-    techStack: ["Python", "Claude Vision API", "Multimodal RAG", "GCP Pub/Sub"],
-    impact: "94% diagnosis accuracy across 40+ diseases · +31% yield prediction accuracy",
-    githubUrl: "https://github.com/iatharva28",
-    liveUrl: "https://github.com/iatharva28",
-    videoUrl: "#",
-    caseStudyUrl: "#",
-  },
-  {
     title: "Options Pricing & Greeks Calculator",
     description:
       "Black-Scholes, Binomial Tree, and Monte Carlo pricing for European options, with full Greeks and volatility surface analysis.",
@@ -301,6 +291,17 @@ export const PROJECTS: Project[] = [
       "Rolling-window regression on financial time-series, with residual diagnostics for structural breaks and regime shifts.",
     techStack: ["Python", "NumPy", "Pandas", "Scikit-learn"],
     impact: "Regime shift detection · Structural break isolation · Residual diagnostics",
+    githubUrl: "https://github.com/iatharva28",
+    liveUrl: "https://github.com/iatharva28",
+    videoUrl: "#",
+    caseStudyUrl: "#",
+  },
+  {
+    title: "AgriIntel — Multimodal Crop Intelligence Platform",
+    description:
+      "Multimodal RAG with Claude Vision and a GCP forecasting agent diagnosing 40+ crop diseases.",
+    techStack: ["Python", "Claude Vision API", "Multimodal RAG", "GCP Pub/Sub"],
+    impact: "94% diagnosis accuracy across 40+ diseases · +31% yield prediction accuracy",
     githubUrl: "https://github.com/iatharva28",
     liveUrl: "https://github.com/iatharva28",
     videoUrl: "#",
@@ -408,12 +409,12 @@ export const ACHIEVEMENTS: Achievement[] = [
 
 export const STATS: { label: string; value: string }[] = [
   { label: "Years building software", value: "5+" },
-  { label: "Production AI systems shipped", value: "5+" },
-  { label: "Adversarial test cases / run", value: "10K+" },
-  { label: "Recommendation lift at scale", value: "+15%" },
+  { label: "Production systems shipped", value: "8+" },
+  { label: "Peak throughput gain", value: "+60%" },
+  { label: "Inference latency cut", value: "−30%" },
 ];
 
 export const ABOUT_PARAGRAPHS: string[] = [
-  "AI/ML Software Engineer at the seam between research and production. Recent work: GCP-hosted LLM inference on Kubernetes, production RAG and agentic workflows in LangChain, and MLflow evaluation harnesses that keep model governance honest.",
-  "Previously built large-scale data pipelines in Spark, Kafka, and Flink for real-time financial analytics, ran statistical signal extraction on NASA LIGO/Virgo data, and shipped ML models in PyTorch and TensorFlow. I care about clean architecture, reproducible experimentation, and the engineering discipline — observability, CI/CD, RBAC, evaluation gates — that makes AI safe to deploy.",
+  "Software Engineer with 5+ years building production backend, distributed data, and ML infrastructure systems. Recent work: GCP-hosted services on Kubernetes, real-time pipelines in Spark, Kafka, and Flink, and ML inference platforms serving enterprise workloads at low latency.",
+  "Earlier I built real-time financial analytics pipelines, ran statistical signal extraction on NASA LIGO/Virgo time-series data, and shipped quantitative tooling — options pricing, statistical arbitrage, and order book analysis. I care about clean architecture, reproducible experimentation, and the engineering discipline — observability, CI/CD, RBAC, evaluation gates — that makes systems safe to deploy at scale.",
 ];

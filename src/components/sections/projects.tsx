@@ -20,7 +20,7 @@ export function Projects() {
       <SectionHeading
         eyebrow="05 · Projects"
         title="Selected work, end to end."
-        description="LLM infrastructure, multimodal RAG, and quant finance systems — each shipped with measurable impact."
+        description="Quantitative finance, ML infrastructure, and backend systems — each shipped with measurable impact."
       />
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">

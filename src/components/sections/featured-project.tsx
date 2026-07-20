@@ -21,7 +21,7 @@ export function FeaturedProject() {
     <Section id="featured" className="border-t border-border/60 bg-muted/30">
       <SectionHeading
         eyebrow="04 · Featured Project"
-        title="LLM safety, before production."
+        title="Safety gates for production LLMs."
         description="Red-teaming harness that turns Constitutional AI into a CI/CD gate."
       />
 

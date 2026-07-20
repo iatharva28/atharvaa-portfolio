@@ -3,17 +3,17 @@
 import { Section } from "@/components/site/section";
 import { SectionHeading } from "@/components/site/section-heading";
 import { FadeIn } from "@/components/site/fade-in";
-import { Brain, Server, Cloud, Database, GitBranch, Cpu } from "lucide-react";
+import { Brain, Server, Cloud, Database, GitBranch, Cpu, LineChart, Code2 } from "lucide-react";
 import { ABOUT_PARAGRAPHS } from "@/lib/portfolio/data";
 
 const FOCUS_AREAS = [
   { label: "Software Engineering", icon: GitBranch },
-  { label: "Artificial Intelligence", icon: Brain },
-  { label: "Machine Learning", icon: Cpu },
-  { label: "Distributed Systems", icon: Server },
-  { label: "Backend", icon: Server },
-  { label: "Cloud", icon: Cloud },
-  { label: "MLOps", icon: Database },
+  { label: "Backend Systems", icon: Server },
+  { label: "Distributed Systems", icon: Database },
+  { label: "Cloud Infrastructure", icon: Cloud },
+  { label: "Machine Learning", icon: Brain },
+  { label: "Quantitative Systems", icon: LineChart },
+  { label: "Performance & Latency", icon: Cpu },
 ];
 
 export function About() {
@@ -21,8 +21,8 @@ export function About() {
     <Section id="about" className="border-t border-border/60">
       <SectionHeading
         eyebrow="01 · About"
-        title="Engineering AI systems that hold up in production."
-        description="LLM infrastructure, agentic systems, distributed data pipelines — built for reliability, evaluation, and clean architecture."
+        title="Production systems across backend, data, ML, and quant."
+        description="Distributed services, real-time pipelines, ML infrastructure, and quantitative tooling — built for reliability, performance, and clean architecture."
       />
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
@@ -63,9 +63,8 @@ export function About() {
                 Currently
               </p>
               <p className="text-sm text-foreground/85 leading-relaxed">
-                Open to AI/ML Software Engineer roles at teams building LLM
-                infrastructure, agentic platforms, RAG systems, and MLOps —
-                open to relocation.
+                Open to Software Engineer, Backend, ML Infrastructure, and
+                Quant Developer roles — open to relocation.
               </p>
             </div>
           </div>
