@@ -186,7 +186,7 @@ export const EXPERIENCE: ExperienceItem[] = [
     company: "Atharva Agro",
     role: "Founding Software Engineer",
     duration: "May 2019 — Aug 2022",
-    location: "Pune, India",
+    location: "Barshi, Maharashtra, India",
     technologies: ["Python", "SQL", "Spark", "Flink", "PyTorch", "Keras", "Power BI", "CI/CD"],
     achievements: [
       "Architected real-time financial analytics pipelines in Python, SQL, Spark, and Flink.",
