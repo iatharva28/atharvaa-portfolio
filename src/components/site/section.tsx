@@ -9,7 +9,7 @@ interface SectionProps extends React.HTMLAttributes<HTMLElement> {
 export function Section({ children, className, containerClassName, ...props }: SectionProps) {
   return (
     <section
-      className={cn("py-16 sm:py-20 md:py-28 scroll-mt-20", className)}
+      className={cn("py-10 sm:py-14 md:py-16 scroll-mt-20", className)}
       {...props}
     >
       <div className={cn("mx-auto max-w-[1200px] px-5 sm:px-8", containerClassName)}>

@@ -24,7 +24,7 @@ export function SectionHeading({
   return (
     <FadeIn
       className={cn(
-        "flex flex-col gap-3 mb-10 sm:mb-14",
+        "flex flex-col gap-2.5 mb-6 sm:mb-8",
         align === "center" && "items-center text-center",
         className
       )}

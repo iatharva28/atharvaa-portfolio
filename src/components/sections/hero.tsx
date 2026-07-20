@@ -10,7 +10,7 @@ export function Hero() {
   return (
     <section
       id="home"
-      className="relative pt-32 sm:pt-36 md:pt-44 pb-16 sm:pb-20 md:pb-28 scroll-mt-20"
+      className="relative pt-20 sm:pt-24 md:pt-28 pb-10 sm:pb-14 md:pb-16 scroll-mt-20"
       aria-label="Introduction"
     >
       <div className="mx-auto max-w-[1200px] px-5 sm:px-8">
