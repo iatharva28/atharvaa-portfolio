@@ -11,7 +11,7 @@ export function Achievements() {
       <SectionHeading
         eyebrow="08 · Achievements"
         title="Beyond the day job."
-        description="Open-source work, competitive programming, research contributions, and recognition that rounds out the engineering profile."
+        description="Open source, competitive programming, research, and recognition."
       />
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">

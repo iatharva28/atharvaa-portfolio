@@ -12,7 +12,7 @@ export function Experience() {
       <SectionHeading
         eyebrow="03 · Experience"
         title="Roles, impact, and the systems I shipped."
-        description="Five years building production software — from founding-engineer data platforms to enterprise LLM inference infrastructure."
+        description="Five years building production software — from founding-engineer data platforms to enterprise LLM inference."
       />
 
       <div className="relative">

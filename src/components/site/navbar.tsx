@@ -162,6 +162,7 @@ export function Navbar() {
           >
             <a
               href={PERSON.resumeUrl}
+              download={PERSON.resumeFilename}
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Download resume (PDF)"
@@ -235,6 +236,7 @@ export function Navbar() {
                 </a>
                 <a
                   href={PERSON.resumeUrl}
+                  download={PERSON.resumeFilename}
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => setMobileOpen(false)}

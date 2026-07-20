@@ -22,7 +22,7 @@ export function FeaturedProject() {
       <SectionHeading
         eyebrow="04 · Featured Project"
         title="LLM safety, before production."
-        description="A red-teaming and evaluation framework that turns Constitutional AI into a CI/CD gate — so policy violations surface before users do."
+        description="Red-teaming harness that turns Constitutional AI into a CI/CD gate."
       />
 
       <FadeIn>
@@ -45,7 +45,7 @@ export function FeaturedProject() {
               <div className="flex sm:flex-col gap-2 sm:shrink-0">
                 <Button asChild variant="outline" size="sm" className="h-9">
                   <a
-                    href="https://github.com/atharvahonkhambe"
+                    href="https://github.com/iatharva28"
                     target="_blank"
                     rel="noopener noreferrer"
                   >

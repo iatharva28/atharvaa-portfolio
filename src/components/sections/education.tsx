@@ -12,7 +12,7 @@ export function Education() {
       <SectionHeading
         eyebrow="06 · Education"
         title="Foundations in computer science."
-        description="Graduate and undergraduate coursework spanning distributed systems, machine learning, data engineering, and statistical modeling."
+        description="Graduate and undergraduate coursework across distributed systems, ML, data engineering, and statistics."
       />
 
       <div className="relative">

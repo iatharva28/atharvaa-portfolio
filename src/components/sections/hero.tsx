@@ -79,6 +79,7 @@ export function Hero() {
               >
                 <a
                   href={PERSON.resumeUrl}
+                  download={PERSON.resumeFilename}
                   target="_blank"
                   rel="noopener noreferrer"
                 >

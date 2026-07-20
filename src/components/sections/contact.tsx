@@ -48,7 +48,7 @@ export function Contact() {
       <SectionHeading
         eyebrow="09 · Contact"
         title="Let's talk."
-        description="Recruiters and hiring managers — the fastest path is email. Copy it, or open a pre-filled Gmail compose."
+        description="Recruiters — fastest path is email. Copy it, or open a pre-filled Gmail compose."
       />
 
       <FadeIn>
@@ -133,6 +133,7 @@ export function Contact() {
           <aside className="lg:col-span-5 flex flex-col gap-3">
             <QuickLink
               href={PERSON.resumeUrl}
+              download={PERSON.resumeFilename}
               icon={<FileText className="h-4 w-4" />}
               label="Resume"
               sublabel="Download PDF"
@@ -213,18 +214,21 @@ function QuickLink({
   label,
   sublabel,
   external,
+  download,
 }: {
   href: string;
   icon: React.ReactNode;
   label: string;
   sublabel: string;
   external?: boolean;
+  download?: string;
 }) {
   return (
     <a
       href={href}
       target={external ? "_blank" : undefined}
       rel={external ? "noopener noreferrer" : undefined}
+      download={download}
       className="group flex items-center gap-3 rounded-2xl border border-border bg-card p-4 sm:p-5 transition-colors hover:border-foreground/20 hover:bg-muted/40"
     >
       <span

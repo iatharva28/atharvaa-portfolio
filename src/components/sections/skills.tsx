@@ -11,7 +11,7 @@ export function Skills() {
       <SectionHeading
         eyebrow="02 · Skills & Tech Stack"
         title="Tools I reach for in production."
-        description="A categorized view of the languages, frameworks, platforms, and infrastructure I use to ship AI/ML systems end-to-end."
+        description="Languages, frameworks, platforms, and infrastructure I use to ship AI/ML systems end-to-end."
       />
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">

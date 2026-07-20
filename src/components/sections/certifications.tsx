@@ -13,7 +13,7 @@ export function Certifications() {
       <SectionHeading
         eyebrow="07 · Certifications"
         title="Credentials, verified."
-        description="Cloud architecture, deep learning, Kubernetes, and ML credentials — click through to verify each one."
+        description="Cloud architecture, deep learning, Kubernetes, and ML — click through to verify."
       />
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">

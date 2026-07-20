@@ -22,7 +22,7 @@ export function About() {
       <SectionHeading
         eyebrow="01 · About"
         title="Engineering AI systems that hold up in production."
-        description="I work across the stack — from LLM inference infrastructure to distributed data pipelines — with a focus on reliability, evaluation, and clean architecture."
+        description="LLM infrastructure, agentic systems, distributed data pipelines — built for reliability, evaluation, and clean architecture."
       />
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
