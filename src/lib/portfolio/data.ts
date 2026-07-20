@@ -299,6 +299,17 @@ export const PROJECTS: Project[] = [
     videoUrl: "#",
     caseStudyUrl: "#",
   },
+  {
+    title: "LLMOps Red-Teaming & Safety Evaluation Framework",
+    description:
+      "Automated red-teaming platform generating 10K+ adversarial cases per run, with an MLflow dashboard gating LLM deployments on safety regressions in CI/CD.",
+    techStack: ["Python", "Claude API", "MLflow", "FastAPI", "Docker", "GitHub Actions"],
+    impact: "10K+ test cases/run · 94% violations caught pre-prod · −78% rollbacks",
+    githubUrl: "https://github.com/iatharva28",
+    liveUrl: "https://github.com/iatharva28",
+    videoUrl: "#",
+    caseStudyUrl: "#",
+  },
 ];
 
 export const EDUCATION: EducationItem[] = [

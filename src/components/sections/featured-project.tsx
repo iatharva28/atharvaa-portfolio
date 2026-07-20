@@ -9,10 +9,7 @@ import {
   Workflow,
   CheckCircle2,
   TrendingUp,
-  Play,
   Github,
-  ArrowUpRight,
-  Cpu,
 } from "lucide-react";
 import { FEATURED_PROJECT } from "@/lib/portfolio/data";
 
@@ -21,8 +18,8 @@ export function FeaturedProject() {
     <Section id="featured" className="border-t border-border/60 bg-muted/30">
       <SectionHeading
         eyebrow="04 · Featured Project"
-        title="Safety gates for production LLMs."
-        description="Red-teaming harness that turns Constitutional AI into a CI/CD gate."
+        title="Options pricing, across three models."
+        description="Black-Scholes, Binomial Tree, and Monte Carlo behind one interface — with full Greeks and volatility surface."
       />
 
       <FadeIn>
@@ -51,17 +48,6 @@ export function FeaturedProject() {
                   >
                     <Github className="h-3.5 w-3.5 mr-1.5" />
                     Code
-                  </a>
-                </Button>
-                <Button
-                  asChild
-                  variant="ghost"
-                  size="sm"
-                  className="h-9 text-muted-foreground"
-                >
-                  <a href="#video" aria-disabled="true">
-                    <Play className="h-3.5 w-3.5 mr-1.5" />
-                    Demo
                   </a>
                 </Button>
               </div>
@@ -126,7 +112,7 @@ export function FeaturedProject() {
             </FadeIn>
           </div>
 
-          {/* Footer: tech stack + video placeholder */}
+          {/* Footer: tech stack */}
           <div className="border-t border-border p-6 sm:p-8 flex flex-col gap-5">
             <div className="flex flex-col gap-3">
               <span className="text-xs font-mono uppercase tracking-[0.18em] text-muted-foreground">
@@ -143,8 +129,6 @@ export function FeaturedProject() {
                 ))}
               </ul>
             </div>
-
-            <VideoPlaceholder title={FEATURED_PROJECT.title} />
           </div>
         </article>
       </FadeIn>
@@ -175,29 +159,6 @@ function Block({
         </h4>
       </header>
       <div className="flex-1">{children}</div>
-    </div>
-  );
-}
-
-function VideoPlaceholder({ title }: { title: string }) {
-  return (
-    <div
-      id="video"
-      className="relative aspect-video w-full rounded-xl border border-dashed border-border bg-muted/40 flex flex-col items-center justify-center gap-2 text-center p-6"
-    >
-      <span
-        className="flex h-12 w-12 items-center justify-center rounded-full border border-border bg-background"
-        aria-hidden="true"
-      >
-        <Play className="h-4 w-4 text-muted-foreground" />
-      </span>
-      <p className="text-sm font-medium text-foreground">
-        Demo video coming soon
-      </p>
-      <p className="text-xs text-muted-foreground max-w-xs">
-        Video walkthrough of {title} will be embedded here. Layout is ready —
-        drop in a URL to activate.
-      </p>
     </div>
   );
 }
