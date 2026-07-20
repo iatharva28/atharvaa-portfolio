@@ -7,9 +7,6 @@ import { Button } from "@/components/ui/button";
 import {
   Github,
   ExternalLink,
-  Play,
-  FileText,
-  ArrowUpRight,
 } from "lucide-react";
 import { PROJECTS } from "@/lib/portfolio/data";
 import type { Project } from "@/types/portfolio";
@@ -126,34 +123,6 @@ function ProjectCard({ project }: { project: Project }) {
             >
               <ExternalLink className="h-3.5 w-3.5" />
               Live
-            </a>
-          </Button>
-          <Button
-            asChild
-            size="sm"
-            variant="ghost"
-            className="h-8 px-2.5 text-xs font-medium text-muted-foreground hover:text-foreground"
-          >
-            <a
-              href={project.videoUrl}
-              aria-label={`${project.title} demo video (placeholder)`}
-            >
-              <Play className="h-3.5 w-3.5" />
-              Video
-            </a>
-          </Button>
-          <Button
-            asChild
-            size="sm"
-            variant="ghost"
-            className="h-8 px-2.5 text-xs font-medium text-muted-foreground hover:text-foreground"
-          >
-            <a
-              href={project.caseStudyUrl}
-              aria-label={`${project.title} case study (placeholder)`}
-            >
-              <FileText className="h-3.5 w-3.5" />
-              Case Study
             </a>
           </Button>
         </div>

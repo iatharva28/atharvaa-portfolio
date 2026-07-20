@@ -126,19 +126,19 @@ export function Hero() {
               initial={{ opacity: 0, y: 8 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.4, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
-              className="grid grid-cols-2 sm:grid-cols-4 gap-px bg-border border border-border rounded-xl overflow-hidden mt-4"
+              className="flex flex-wrap gap-3 mt-4"
             >
               {STATS.map((stat) => (
                 <div
                   key={stat.label}
-                  className="flex flex-col gap-1 p-4 bg-background"
+                  className="flex items-baseline gap-2 rounded-lg border border-border bg-card px-4 py-2.5"
                 >
+                  <dd className="text-2xl font-semibold tracking-tight text-foreground font-mono">
+                    {stat.value}
+                  </dd>
                   <dt className="text-xs sm:text-sm text-muted-foreground font-medium">
                     {stat.label}
                   </dt>
-                  <dd className="text-lg sm:text-xl font-semibold tracking-tight text-foreground font-mono">
-                    {stat.value}
-                  </dd>
                 </div>
               ))}
             </motion.dl>

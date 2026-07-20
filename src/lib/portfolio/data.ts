@@ -225,44 +225,25 @@ export const EXPERIENCE: ExperienceItem[] = [
 ];
 
 export const FEATURED_PROJECT: FeaturedProject = {
-  title: "LLMOps Red-Teaming & Safety Evaluation Framework",
+  title: "Options Pricing & Greeks Calculator",
   tagline:
-    "Automated red-teaming platform that generates adversarial test cases and gates LLM deployments on safety regressions in CI/CD.",
+    "Quantitative pricing engine implementing Black-Scholes, Binomial Tree, and Monte Carlo models for European options, with full Greeks and volatility surface analysis.",
   problem:
-    "Production LLMs need a systematic way to surface policy violations and jailbreaks before users do — not after the incident report.",
+    "Pricing European options across multiple model families — while keeping Greeks consistent and volatility surfaces tractable — requires a unified numerical framework rather than scattered scripts.",
   architecture:
-    "FastAPI orchestrator drives Claude API adversarial generation via Constitutional AI across 8 safety dimensions. Results land in MLflow as a safety dashboard; Docker + GitHub Actions gate every deployment on safety regressions.",
+    "Vectorized NumPy/SciPy core with three pricing engines (Black-Scholes closed form, Binomial Tree lattice, Monte Carlo simulation) behind a shared interface. Greeks derived analytically where closed forms exist, numerically otherwise. Volatility surface built from market strikes and maturities.",
   solution:
-    "Automated platform producing 10K+ adversarial cases per run, with an MLflow dashboard that flags violations pre-production. Wired as a deployment gate, it cut rollbacks by 78%.",
-  technologies: [
-    "Python",
-    "Claude API",
-    "Constitutional AI",
-    "MLflow",
-    "FastAPI",
-    "Docker",
-    "GitHub Actions",
-  ],
+    "Built a unified pricing framework that produces consistent prices and Greeks across all three models, with a volatility surface module for visualizing term structure and skew. The same option can be priced across models side-by-side to validate implementation correctness.",
+  technologies: ["Python", "NumPy", "SciPy", "Matplotlib", "Pandas"],
   impact: [
-    "10K+ adversarial test cases generated per run across 8 safety dimensions",
-    "94% of policy violations caught pre-production",
-    "78% reduction in production rollbacks",
-    "Safety regression gate integrated into every CI/CD deployment",
+    "3 pricing engines — Black-Scholes, Binomial Tree, Monte Carlo — behind one interface",
+    "Full Greeks (Delta, Gamma, Vega, Theta, Rho) computed analytically and numerically",
+    "Volatility surface visualization across strikes and maturities",
+    "Side-by-side model comparison for implementation validation",
   ],
 };
 
 export const PROJECTS: Project[] = [
-  {
-    title: "Options Pricing & Greeks Calculator",
-    description:
-      "Black-Scholes, Binomial Tree, and Monte Carlo pricing for European options, with full Greeks and volatility surface analysis.",
-    techStack: ["Python", "NumPy", "SciPy"],
-    impact: "Black-Scholes · Binomial · Monte Carlo · Full Greeks · Volatility surface",
-    githubUrl: "https://github.com/iatharva28",
-    liveUrl: "https://github.com/iatharva28",
-    videoUrl: "#",
-    caseStudyUrl: "#",
-  },
   {
     title: "Statistical Arbitrage Signal Exploration",
     description:
@@ -408,13 +389,10 @@ export const ACHIEVEMENTS: Achievement[] = [
 ];
 
 export const STATS: { label: string; value: string }[] = [
-  { label: "Years building software", value: "5+" },
-  { label: "Production systems shipped", value: "8+" },
-  { label: "Peak throughput gain", value: "+60%" },
-  { label: "Inference latency cut", value: "−30%" },
+  { label: "Years building software", value: "3+" },
 ];
 
 export const ABOUT_PARAGRAPHS: string[] = [
-  "Software Engineer with 5+ years building production backend, distributed data, and ML infrastructure systems. Recent work: GCP-hosted services on Kubernetes, real-time pipelines in Spark, Kafka, and Flink, and ML inference platforms serving enterprise workloads at low latency.",
+  "Software Engineer with 3+ years building production backend, distributed data, and ML infrastructure systems. Recent work: GCP-hosted services on Kubernetes, real-time pipelines in Spark, Kafka, and Flink, and ML inference platforms serving enterprise workloads at low latency.",
   "Earlier I built real-time financial analytics pipelines, ran statistical signal extraction on NASA LIGO/Virgo time-series data, and shipped quantitative tooling — options pricing, statistical arbitrage, and order book analysis. I care about clean architecture, reproducible experimentation, and the engineering discipline — observability, CI/CD, RBAC, evaluation gates — that makes systems safe to deploy at scale.",
 ];

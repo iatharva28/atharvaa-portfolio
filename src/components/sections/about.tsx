@@ -3,7 +3,7 @@
 import { Section } from "@/components/site/section";
 import { SectionHeading } from "@/components/site/section-heading";
 import { FadeIn } from "@/components/site/fade-in";
-import { Brain, Server, Cloud, Database, GitBranch, Cpu, LineChart, Code2 } from "lucide-react";
+import { Brain, Server, Cloud, Database, GitBranch, Cpu, LineChart } from "lucide-react";
 import { ABOUT_PARAGRAPHS } from "@/lib/portfolio/data";
 
 const FOCUS_AREAS = [
