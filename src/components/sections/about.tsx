@@ -1,0 +1,76 @@
+"use client";
+
+import { Section } from "@/components/site/section";
+import { SectionHeading } from "@/components/site/section-heading";
+import { FadeIn } from "@/components/site/fade-in";
+import { Brain, Server, Cloud, Database, GitBranch, Cpu } from "lucide-react";
+import { ABOUT_PARAGRAPHS } from "@/lib/portfolio/data";
+
+const FOCUS_AREAS = [
+  { label: "Software Engineering", icon: GitBranch },
+  { label: "Artificial Intelligence", icon: Brain },
+  { label: "Machine Learning", icon: Cpu },
+  { label: "Distributed Systems", icon: Server },
+  { label: "Backend", icon: Server },
+  { label: "Cloud", icon: Cloud },
+  { label: "MLOps", icon: Database },
+];
+
+export function About() {
+  return (
+    <Section id="about" className="border-t border-border/60">
+      <SectionHeading
+        eyebrow="01 · About"
+        title="Engineering AI systems that hold up in production."
+        description="I work across the stack — from LLM inference infrastructure to distributed data pipelines — with a focus on reliability, evaluation, and clean architecture."
+      />
+
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
+        <div className="lg:col-span-7 flex flex-col gap-5">
+          {ABOUT_PARAGRAPHS.map((para, i) => (
+            <FadeIn key={i} delay={i * 0.05}>
+              <p className="text-base sm:text-lg leading-relaxed text-foreground/85 text-pretty">
+                {para}
+              </p>
+            </FadeIn>
+          ))}
+        </div>
+
+        <FadeIn as="div" delay={0.1} className="lg:col-span-5">
+          <div className="rounded-2xl border border-border bg-card p-6 sm:p-7">
+            <h3 className="text-sm font-mono uppercase tracking-[0.18em] text-muted-foreground mb-4">
+              Focus areas
+            </h3>
+            <ul className="flex flex-col gap-2.5">
+              {FOCUS_AREAS.map((area) => (
+                <li
+                  key={area.label}
+                  className="flex items-center gap-3 text-sm sm:text-base text-foreground"
+                >
+                  <span
+                    className="flex h-8 w-8 items-center justify-center rounded-md bg-muted text-muted-foreground"
+                    aria-hidden="true"
+                  >
+                    <area.icon className="h-4 w-4" />
+                  </span>
+                  <span className="font-medium">{area.label}</span>
+                </li>
+              ))}
+            </ul>
+
+            <div className="mt-6 pt-6 border-t border-border">
+              <p className="text-xs font-mono uppercase tracking-[0.18em] text-muted-foreground mb-2">
+                Currently
+              </p>
+              <p className="text-sm text-foreground/85 leading-relaxed">
+                Open to AI/ML Software Engineer roles at teams building LLM
+                infrastructure, agentic platforms, RAG systems, and MLOps —
+                open to relocation.
+              </p>
+            </div>
+          </div>
+        </FadeIn>
+      </div>
+    </Section>
+  );
+}
