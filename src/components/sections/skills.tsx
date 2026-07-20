@@ -11,23 +11,20 @@ export function Skills() {
       <SectionHeading
         eyebrow="02 · Skills & Tech Stack"
         title="Tools I reach for in production."
-        description="Languages, frameworks, platforms, and infrastructure I use to ship AI/ML systems end-to-end."
+        description="Languages, frameworks, platforms, and infrastructure I use to ship systems end-to-end."
       />
 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-px bg-border border border-border rounded-2xl overflow-hidden">
         {SKILL_CATEGORIES.map((category, idx) => (
-          <FadeIn key={category.title} delay={idx * 0.04}>
-            <article className="group h-full rounded-2xl border border-border bg-card p-5 sm:p-6 transition-colors hover:border-foreground/20">
-              <header className="flex items-center gap-3 mb-4">
-                <span
-                  className="flex h-9 w-9 items-center justify-center rounded-lg bg-muted text-foreground"
-                  aria-hidden="true"
-                >
-                  <category.icon className="h-4 w-4" />
-                </span>
-                <h3 className="text-sm sm:text-base font-semibold tracking-tight text-foreground">
+          <FadeIn key={category.title} delay={idx * 0.03}>
+            <article className="group h-full bg-card p-6 sm:p-7 transition-colors hover:bg-secondary/40">
+              <header className="mb-5 flex items-baseline justify-between gap-3">
+                <h3 className="font-serif text-lg sm:text-xl tracking-tight text-foreground">
                   {category.title}
                 </h3>
+                <span className="text-[11px] font-medium uppercase tracking-[0.18em] text-muted-foreground/70 shrink-0">
+                  {String(idx + 1).padStart(2, "0")}
+                </span>
               </header>
               <ul className="flex flex-wrap gap-1.5">
                 {category.skills.map((skill) => (

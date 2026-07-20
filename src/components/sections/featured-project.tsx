@@ -28,11 +28,11 @@ export function FeaturedProject() {
           <div className="border-b border-border p-6 sm:p-8">
             <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-4">
               <div className="flex flex-col gap-2 max-w-2xl">
-                <div className="inline-flex items-center gap-1.5 self-start rounded-full border border-amber-500/30 bg-amber-500/10 px-2.5 py-0.5 text-xs font-mono text-amber-700 dark:text-amber-400">
-                  <span className="h-1 w-1 rounded-full bg-amber-500" />
+                <div className="inline-flex items-center gap-1.5 self-start text-[11px] font-medium uppercase tracking-[0.2em] text-accent-warm">
+                  <span className="h-1 w-1 rounded-full bg-accent-warm" />
                   Featured
                 </div>
-                <h3 className="text-xl sm:text-2xl md:text-3xl font-semibold tracking-tight text-foreground text-balance">
+                <h3 className="font-serif text-2xl sm:text-3xl md:text-4xl tracking-tight text-foreground text-balance leading-[1.1]">
                   {FEATURED_PROJECT.title}
                 </h3>
                 <p className="text-sm sm:text-base text-muted-foreground leading-relaxed text-pretty">
@@ -115,14 +115,14 @@ export function FeaturedProject() {
           {/* Footer: tech stack */}
           <div className="border-t border-border p-6 sm:p-8 flex flex-col gap-5">
             <div className="flex flex-col gap-3">
-              <span className="text-xs font-mono uppercase tracking-[0.18em] text-muted-foreground">
+              <span className="text-[11px] font-medium uppercase tracking-[0.2em] text-muted-foreground">
                 Technologies
               </span>
               <ul className="flex flex-wrap gap-1.5">
                 {FEATURED_PROJECT.technologies.map((t) => (
                   <li
                     key={t}
-                    className="inline-flex items-center rounded-md border border-border bg-background px-2.5 py-1 text-xs sm:text-[13px] font-mono text-foreground/85"
+                    className="inline-flex items-center rounded-md border border-border bg-background px-2.5 py-1 text-xs sm:text-[13px] font-medium text-foreground/85"
                   >
                     {t}
                   </li>
@@ -154,7 +154,7 @@ function Block({
         >
           {icon}
         </span>
-        <h4 className="text-sm font-semibold tracking-tight text-foreground">
+        <h4 className="text-[11px] font-semibold uppercase tracking-[0.18em] text-muted-foreground">
           {label}
         </h4>
       </header>

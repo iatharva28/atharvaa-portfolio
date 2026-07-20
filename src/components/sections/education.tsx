@@ -35,34 +35,34 @@ export function Education() {
                 <article className="rounded-2xl border border-border bg-card p-5 sm:p-7 transition-colors hover:border-foreground/20">
                   <header className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-3">
                     <div className="flex flex-col gap-1">
-                      <h3 className="text-base sm:text-lg font-semibold tracking-tight text-foreground">
+                      <h3 className="font-serif text-xl sm:text-2xl tracking-tight text-foreground leading-tight">
                         {item.degree}
                       </h3>
                       <p className="text-sm font-medium text-muted-foreground">
                         {item.institution}
                       </p>
                     </div>
-                    <span className="self-start inline-flex items-center rounded-md border border-border bg-background px-2.5 py-1 text-xs font-mono text-muted-foreground whitespace-nowrap">
+                    <span className="self-start inline-flex items-center rounded-md border border-border bg-background px-2.5 py-1 text-xs font-medium text-muted-foreground whitespace-nowrap">
                       {item.duration}
                     </span>
                   </header>
 
                   {item.details && (
-                    <p className="text-xs sm:text-sm font-mono text-foreground/80 mb-4">
+                    <p className="text-sm text-foreground/80 mb-4 font-medium">
                       {item.details}
                     </p>
                   )}
 
                   {item.coursework && (
                     <div className="flex flex-col gap-2">
-                      <span className="text-[11px] font-mono uppercase tracking-[0.16em] text-muted-foreground/80">
+                      <span className="text-[11px] font-medium uppercase tracking-[0.18em] text-muted-foreground/80">
                         Relevant coursework
                       </span>
                       <ul className="flex flex-wrap gap-1.5">
                         {item.coursework.map((c) => (
                           <li
                             key={c}
-                            className="inline-flex items-center rounded-md bg-muted px-2 py-0.5 text-[11px] sm:text-xs font-mono text-muted-foreground"
+                            className="inline-flex items-center rounded-md bg-muted px-2 py-0.5 text-[11px] sm:text-xs font-medium text-muted-foreground"
                           >
                             {c}
                           </li>

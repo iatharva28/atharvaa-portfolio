@@ -38,7 +38,7 @@ export function About() {
 
         <FadeIn as="div" delay={0.1} className="lg:col-span-5">
           <div className="rounded-2xl border border-border bg-card p-6 sm:p-7">
-            <h3 className="text-sm font-mono uppercase tracking-[0.18em] text-muted-foreground mb-4">
+            <h3 className="text-[11px] font-medium uppercase tracking-[0.2em] text-muted-foreground mb-5">
               Focus areas
             </h3>
             <ul className="flex flex-col gap-2.5">
@@ -48,10 +48,10 @@ export function About() {
                   className="flex items-center gap-3 text-sm sm:text-base text-foreground"
                 >
                   <span
-                    className="flex h-8 w-8 items-center justify-center rounded-md bg-muted text-muted-foreground"
+                    className="flex h-7 w-7 items-center justify-center rounded-md bg-muted text-muted-foreground"
                     aria-hidden="true"
                   >
-                    <area.icon className="h-4 w-4" />
+                    <area.icon className="h-3.5 w-3.5" />
                   </span>
                   <span className="font-medium">{area.label}</span>
                 </li>
@@ -59,7 +59,7 @@ export function About() {
             </ul>
 
             <div className="mt-6 pt-6 border-t border-border">
-              <p className="text-xs font-mono uppercase tracking-[0.18em] text-muted-foreground mb-2">
+              <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-muted-foreground mb-2">
                 Currently
               </p>
               <p className="text-sm text-foreground/85 leading-relaxed">

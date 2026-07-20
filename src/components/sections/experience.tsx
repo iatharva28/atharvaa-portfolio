@@ -37,7 +37,7 @@ export function Experience() {
                 <article className="group rounded-2xl border border-border bg-card p-5 sm:p-7 transition-colors hover:border-foreground/20">
                   <header className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-4">
                     <div className="flex flex-col gap-1">
-                      <h3 className="text-lg sm:text-xl font-semibold tracking-tight text-foreground">
+                      <h3 className="font-serif text-xl sm:text-2xl tracking-tight text-foreground leading-tight">
                         {item.role}
                       </h3>
                       <p className="text-sm sm:text-base font-medium text-muted-foreground">
@@ -50,7 +50,7 @@ export function Experience() {
                         )}
                       </p>
                     </div>
-                    <span className="self-start inline-flex items-center rounded-md border border-border bg-background px-2.5 py-1 text-xs font-mono text-muted-foreground whitespace-nowrap">
+                    <span className="self-start inline-flex items-center rounded-md border border-border bg-background px-2.5 py-1 text-xs font-medium text-muted-foreground whitespace-nowrap">
                       {item.duration}
                     </span>
                   </header>
@@ -78,7 +78,7 @@ export function Experience() {
                             key={m.label}
                             className="flex flex-col gap-0.5 p-3 bg-background"
                           >
-                            <span className="text-base sm:text-lg font-semibold font-mono tracking-tight text-foreground">
+                            <span className="font-serif text-xl sm:text-2xl tracking-tight text-foreground">
                               {m.value}
                             </span>
                             <span className="text-[11px] sm:text-xs text-muted-foreground leading-tight">
@@ -93,7 +93,7 @@ export function Experience() {
                       {item.technologies.map((tech) => (
                         <li
                           key={tech}
-                          className="inline-flex items-center rounded-md bg-muted px-2 py-0.5 text-[11px] sm:text-xs font-mono text-muted-foreground"
+                          className="inline-flex items-center rounded-md bg-muted px-2 py-0.5 text-[11px] sm:text-xs font-medium text-muted-foreground"
                         >
                           {tech}
                         </li>

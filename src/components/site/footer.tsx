@@ -19,7 +19,7 @@ export function Footer() {
               aria-label={`${PERSON.name} — back to top`}
             >
               <span
-                className="flex h-8 w-8 items-center justify-center rounded-md bg-foreground text-background font-mono text-sm font-semibold"
+                className="flex h-8 w-8 items-center justify-center rounded-md bg-foreground text-background font-serif text-base"
                 aria-hidden="true"
               >
                 {PERSON.initials}
@@ -31,7 +31,7 @@ export function Footer() {
             <p className="text-sm text-muted-foreground leading-relaxed max-w-sm text-pretty">
               {PERSON.role} — {PERSON.focus}
             </p>
-            <p className="text-xs text-muted-foreground/80 font-mono">
+            <p className="text-xs text-muted-foreground/80">
               {PERSON.location}
             </p>
           </div>
@@ -41,7 +41,7 @@ export function Footer() {
             className="md:col-span-4 flex flex-col gap-3"
             aria-label="Footer"
           >
-            <h3 className="text-xs font-mono uppercase tracking-[0.18em] text-muted-foreground">
+            <h3 className="text-[11px] font-medium uppercase tracking-[0.2em] text-muted-foreground">
               Sections
             </h3>
             <ul className="grid grid-cols-2 gap-x-4 gap-y-2">
@@ -60,7 +60,7 @@ export function Footer() {
 
           {/* Social */}
           <div className="md:col-span-3 flex flex-col gap-3">
-            <h3 className="text-xs font-mono uppercase tracking-[0.18em] text-muted-foreground">
+            <h3 className="text-[11px] font-medium uppercase tracking-[0.2em] text-muted-foreground">
               Elsewhere
             </h3>
             <ul className="flex flex-col gap-2">

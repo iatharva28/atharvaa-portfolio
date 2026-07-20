@@ -82,7 +82,7 @@ export function Navbar() {
           aria-label={`${PERSON.name} — home`}
         >
           <span
-            className="flex h-8 w-8 items-center justify-center rounded-md bg-foreground text-background font-mono text-sm font-semibold tracking-tight transition-transform group-hover:scale-105"
+            className="flex h-8 w-8 items-center justify-center rounded-md bg-foreground text-background font-serif text-base tracking-tight transition-transform group-hover:scale-105"
             aria-hidden="true"
           >
             {PERSON.initials}

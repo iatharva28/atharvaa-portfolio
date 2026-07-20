@@ -25,7 +25,7 @@ export function Contact() {
   const { copied, copy } = useClipboard();
   const gmailComposeUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(
     PERSON.email
-  )}&su=${encodeURIComponent("Opportunity — AI/ML Software Engineer")}`;
+  )}&su=${encodeURIComponent("Opportunity — Software Engineer")}`;
 
   const onCopyEmail = async () => {
     const ok = await copy(PERSON.email);
@@ -63,13 +63,13 @@ export function Contact() {
                 >
                   <Mail className="h-4 w-4" />
                 </span>
-                <h3 className="text-base sm:text-lg font-semibold tracking-tight text-foreground">
+                <h3 className="text-[11px] font-semibold uppercase tracking-[0.2em] text-muted-foreground">
                   Email
                 </h3>
               </div>
               <a
                 href={`mailto:${PERSON.email}`}
-                className="text-base sm:text-lg font-mono font-medium text-foreground hover:underline underline-offset-4 decoration-2 break-all"
+                className="font-serif text-xl sm:text-2xl font-medium text-foreground hover:underline underline-offset-4 decoration-2 break-all tracking-tight"
               >
                 {PERSON.email}
               </a>
@@ -180,7 +180,7 @@ function ContactRow({
 }) {
   const content = (
     <div className="flex flex-col gap-1">
-      <span className="text-[11px] font-mono uppercase tracking-[0.16em] text-muted-foreground/80">
+      <span className="text-[11px] font-medium uppercase tracking-[0.18em] text-muted-foreground/80">
         {label}
       </span>
       <span className="text-sm sm:text-[15px] text-foreground font-medium">

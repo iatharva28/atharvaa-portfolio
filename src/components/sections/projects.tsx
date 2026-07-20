@@ -34,19 +34,18 @@ export function Projects() {
 function ProjectCard({ project }: { project: Project }) {
   return (
     <article className="group relative h-full flex flex-col rounded-2xl border border-border bg-card overflow-hidden transition-colors hover:border-foreground/20">
-      {/* Image / placeholder */}
+      {/* Image / placeholder — soft radial, no grid */}
       <div className="relative aspect-[16/10] overflow-hidden border-b border-border bg-muted/40">
         <div
-          className="absolute inset-0 opacity-50"
+          className="absolute inset-0"
           aria-hidden="true"
           style={{
             backgroundImage:
-              "linear-gradient(to right, var(--border) 1px, transparent 1px), linear-gradient(to bottom, var(--border) 1px, transparent 1px)",
-            backgroundSize: "20px 20px",
+              "radial-gradient(circle at 30% 30%, var(--accent) 0%, transparent 55%), radial-gradient(circle at 75% 70%, var(--accent) 0%, transparent 55%)",
           }}
         />
         <div className="absolute inset-0 flex items-center justify-center">
-          <span className="font-mono text-3xl font-semibold text-muted-foreground/40 tracking-tight">
+          <span className="font-serif text-5xl text-muted-foreground/35 tracking-tight">
             {project.title
               .split(" ")
               .slice(0, 2)
@@ -55,15 +54,12 @@ function ProjectCard({ project }: { project: Project }) {
               .toUpperCase()}
           </span>
         </div>
-        <div className="absolute top-2.5 left-2.5 inline-flex items-center rounded-md border border-border bg-background/80 backdrop-blur px-2 py-0.5 text-[10px] font-mono uppercase tracking-widest text-muted-foreground">
-          Project
-        </div>
       </div>
 
       {/* Body */}
       <div className="flex flex-1 flex-col gap-4 p-5">
         <div className="flex flex-col gap-2">
-          <h3 className="text-base sm:text-lg font-semibold tracking-tight text-foreground">
+          <h3 className="font-serif text-lg sm:text-xl tracking-tight text-foreground leading-tight">
             {project.title}
           </h3>
           <p className="text-sm text-muted-foreground leading-relaxed text-pretty">
@@ -72,7 +68,7 @@ function ProjectCard({ project }: { project: Project }) {
         </div>
 
         <div className="flex flex-col gap-1.5 mt-auto">
-          <span className="text-[11px] font-mono uppercase tracking-[0.16em] text-muted-foreground/80">
+          <span className="text-[11px] font-medium uppercase tracking-[0.18em] text-muted-foreground/80">
             Impact
           </span>
           <p className="text-xs sm:text-[13px] text-foreground/80 leading-relaxed">
@@ -84,7 +80,7 @@ function ProjectCard({ project }: { project: Project }) {
           {project.techStack.map((tech) => (
             <li
               key={tech}
-              className="inline-flex items-center rounded-md bg-muted px-2 py-0.5 text-[11px] font-mono text-muted-foreground"
+              className="inline-flex items-center rounded-md bg-muted px-2 py-0.5 text-[11px] font-medium text-muted-foreground"
             >
               {tech}
             </li>

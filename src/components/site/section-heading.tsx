@@ -33,17 +33,17 @@ export function SectionHeading({
         <span
           id={id ? `${id}-eyebrow` : undefined}
           className={cn(
-            "inline-flex items-center gap-2 text-xs font-mono uppercase tracking-[0.18em] text-muted-foreground",
+            "inline-flex items-center gap-2.5 text-[11px] font-medium uppercase tracking-[0.2em] text-muted-foreground",
             align === "center" && "justify-center"
           )}
         >
-          <span className="h-px w-6 bg-border" aria-hidden="true" />
+          <span className="h-px w-5 bg-accent-warm/60" aria-hidden="true" />
           {eyebrow}
         </span>
       )}
       <h2
         id={id ? `${id}-title` : undefined}
-        className="text-2xl sm:text-3xl md:text-4xl font-semibold tracking-tight text-foreground text-balance"
+        className="font-serif text-3xl sm:text-4xl md:text-[2.75rem] leading-[1.1] tracking-[-0.02em] text-foreground text-balance"
       >
         {title}
       </h2>

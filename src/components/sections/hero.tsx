@@ -14,21 +14,21 @@ export function Hero() {
       aria-label="Introduction"
     >
       <div className="mx-auto max-w-[1200px] px-5 sm:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-12 items-center">
           {/* Left: copy */}
           <div className="lg:col-span-7 flex flex-col gap-7">
             <motion.div
               initial={{ opacity: 0, y: 6 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
-              className="inline-flex items-center gap-2 self-start rounded-full border border-border bg-card/50 px-3 py-1 text-xs font-mono text-muted-foreground"
+              className="inline-flex items-center gap-2 self-start text-sm text-muted-foreground"
             >
               <span className="relative flex h-1.5 w-1.5">
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-500/70" />
                 <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-emerald-500" />
               </span>
-              <span className="inline-flex items-center gap-1">
-                <MapPin className="h-3 w-3" aria-hidden="true" />
+              <span className="inline-flex items-center gap-1.5">
+                <MapPin className="h-3.5 w-3.5" aria-hidden="true" />
                 {PERSON.location}
               </span>
             </motion.div>
@@ -39,13 +39,13 @@ export function Hero() {
               transition={{ duration: 0.4, delay: 0.05, ease: [0.16, 1, 0.3, 1] }}
               className="flex flex-col gap-4"
             >
-              <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-semibold tracking-tight text-foreground leading-[1.05] text-balance">
+              <h1 className="font-serif text-5xl sm:text-6xl md:text-7xl lg:text-[5.5rem] leading-[0.98] tracking-[-0.025em] text-foreground text-balance">
                 {PERSON.name}
               </h1>
-              <p className="text-xl sm:text-2xl md:text-3xl font-medium text-foreground/80 tracking-tight">
+              <p className="text-xl sm:text-2xl md:text-3xl font-medium text-foreground tracking-[-0.01em]">
                 {PERSON.role}
               </p>
-              <p className="text-sm sm:text-base md:text-lg font-mono text-muted-foreground tracking-tight">
+              <p className="text-sm sm:text-base text-muted-foreground tracking-tight max-w-xl">
                 {PERSON.focus}
               </p>
             </motion.div>
@@ -133,7 +133,7 @@ export function Hero() {
                   key={stat.label}
                   className="flex items-baseline gap-2 rounded-lg border border-border bg-card px-4 py-2.5"
                 >
-                  <dd className="text-2xl font-semibold tracking-tight text-foreground font-mono">
+                  <dd className="font-serif text-2xl tracking-tight text-foreground">
                     {stat.value}
                   </dd>
                   <dt className="text-xs sm:text-sm text-muted-foreground font-medium">
@@ -163,67 +163,40 @@ function ProfileCard() {
   return (
     <div className="relative w-full max-w-sm">
       <div className="relative aspect-[4/5] rounded-2xl border border-border bg-card overflow-hidden shadow-sm">
-        {/* Subtle grid background */}
+        {/* Subtle paper-grain background instead of grid */}
         <div
-          className="absolute inset-0 opacity-[0.35] dark:opacity-[0.25]"
+          className="absolute inset-0 opacity-40"
           aria-hidden="true"
           style={{
             backgroundImage:
-              "linear-gradient(to right, var(--border) 1px, transparent 1px), linear-gradient(to bottom, var(--border) 1px, transparent 1px)",
-            backgroundSize: "24px 24px",
-            maskImage:
-              "radial-gradient(ellipse 80% 70% at 50% 30%, black 30%, transparent 75%)",
-            WebkitMaskImage:
-              "radial-gradient(ellipse 80% 70% at 50% 30%, black 30%, transparent 75%)",
+              "radial-gradient(circle at 25% 20%, var(--accent) 0%, transparent 45%), radial-gradient(circle at 80% 80%, var(--accent) 0%, transparent 50%)",
           }}
         />
 
-        {/* Initials avatar */}
-        <div className="absolute inset-0 flex flex-col items-center justify-center gap-4">
-          <div className="relative">
-            <div className="flex h-32 w-32 sm:h-40 sm:w-40 items-center justify-center rounded-full border border-border bg-background shadow-sm">
-              <span className="font-mono text-5xl sm:text-6xl font-semibold tracking-tight text-foreground">
-                {PERSON.initials}
-              </span>
-            </div>
-            <span className="absolute -bottom-1 -right-1 flex h-7 w-7 items-center justify-center rounded-full bg-emerald-500 text-white text-xs font-medium border-4 border-background">
-              ●
+        {/* Initials avatar — serif, no code-editor chrome */}
+        <div className="absolute inset-0 flex flex-col items-center justify-center gap-5">
+          <div className="flex h-36 w-36 sm:h-44 sm:w-44 items-center justify-center rounded-full border border-border bg-background/60 backdrop-blur-sm">
+            <span className="font-serif text-6xl sm:text-7xl tracking-tight text-foreground">
+              {PERSON.initials}
             </span>
           </div>
           <div className="flex flex-col items-center gap-1.5 px-6 text-center">
             <p className="text-sm font-semibold tracking-tight text-foreground">
               {PERSON.fullName}
             </p>
-            <p className="text-xs font-mono text-muted-foreground">
+            <p className="text-xs text-muted-foreground">
               {PERSON.role}
             </p>
           </div>
         </div>
-
-        {/* Corner labels — code editor aesthetic */}
-        <div className="absolute top-3 left-3 flex items-center gap-1.5">
-          <span className="h-2 w-2 rounded-full bg-muted-foreground/30" />
-          <span className="h-2 w-2 rounded-full bg-muted-foreground/30" />
-          <span className="h-2 w-2 rounded-full bg-muted-foreground/30" />
-        </div>
-        <div className="absolute top-3 right-3 font-mono text-[10px] uppercase tracking-widest text-muted-foreground">
-          profile.tsx
-        </div>
-        <div className="absolute bottom-3 inset-x-3 flex items-center justify-between font-mono text-[10px] text-muted-foreground/80">
-          <span>main</span>
-          <span>UTF-8</span>
-        </div>
       </div>
 
-      {/* Floating tech chips */}
-      <div className="absolute -bottom-4 -left-4 hidden sm:flex flex-col gap-1.5 rounded-lg border border-border bg-card p-2.5 shadow-sm">
-        <div className="flex items-center gap-1.5 text-xs font-mono text-muted-foreground">
+      {/* Single status chip — no mono, no "developer vibes" */}
+      <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 sm:left-4 sm:translate-x-0 rounded-full border border-border bg-card px-4 py-2 shadow-sm">
+        <div className="flex items-center gap-2 text-xs font-medium text-foreground">
           <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
           Available for roles
         </div>
-      </div>
-      <div className="absolute -top-4 -right-4 hidden sm:block rounded-lg border border-border bg-card px-3 py-1.5 font-mono text-[11px] text-muted-foreground shadow-sm">
-        M.S. CS · IIT Chicago
       </div>
     </div>
   );
