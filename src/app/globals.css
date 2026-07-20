@@ -162,7 +162,11 @@
 
 @layer utilities {
   .font-serif {
-    font-family: var(--font-serif), ui-serif, Georgia, serif;
+    /* Headings use the same sans as body, but tighter tracking + heavier weight
+       for editorial hierarchy without a separate display face. */
+    font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+    font-weight: 600 !important;
+    letter-spacing: -0.02em;
   }
   .scrollbar-thin {
     scrollbar-width: thin;

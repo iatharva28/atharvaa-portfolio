@@ -39,6 +39,9 @@ export function Skills() {
             </article>
           </FadeIn>
         ))}
+        {/* Filler cells — keep the grid flush on lg (10 items → fill 2 to reach 12 = 4 full rows) */}
+        <div className="hidden lg:block bg-background" aria-hidden="true" />
+        <div className="hidden lg:block bg-background" aria-hidden="true" />
       </div>
     </Section>
   );

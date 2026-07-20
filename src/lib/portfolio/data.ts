@@ -39,7 +39,7 @@ export const PERSON = {
   focus: "Distributed Systems · Backend · ML Infrastructure · Quantitative Systems",
   email: "atharvahonkhambe@gmail.com",
   phone: "+91 72192 08748",
-  location: "Pune, India — Open to Relocation",
+  location: "Pune, India · Open to Global Opportunities | Willing to Relocate",
   github: "https://github.com/iatharva28",
   linkedin: "https://www.linkedin.com/in/atharva28/",
   leetcode: "https://leetcode.com/u/iatharva28",
