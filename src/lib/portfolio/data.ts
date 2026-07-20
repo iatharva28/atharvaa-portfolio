@@ -334,18 +334,6 @@ export const EDUCATION: EducationItem[] = [
       "Algorithms",
     ],
   },
-  {
-    degree: "B.E. Computer Engineering",
-    institution: "Vishwakarma Institute of Information Technology, Pune",
-    duration: "Aug 2017 — May 2021",
-    coursework: [
-      "Operating Systems",
-      "Database Systems",
-      "Computer Networks",
-      "Software Engineering",
-      "Data Structures & Algorithms",
-    ],
-  },
 ];
 
 export const CERTIFICATIONS: Certification[] = [

@@ -7,8 +7,6 @@ import { FeaturedProject } from "@/components/sections/featured-project";
 import { Projects } from "@/components/sections/projects";
 import { Skills } from "@/components/sections/skills";
 import { Education } from "@/components/sections/education";
-import { Certifications } from "@/components/sections/certifications";
-import { Achievements } from "@/components/sections/achievements";
 import { Contact } from "@/components/sections/contact";
 
 export default function Home() {
@@ -29,8 +27,6 @@ export default function Home() {
         <Projects />
         <Skills />
         <Education />
-        <Certifications />
-        <Achievements />
         <Contact />
       </main>
       <Footer />

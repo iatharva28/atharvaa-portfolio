@@ -46,7 +46,7 @@ export function Contact() {
   return (
     <Section id="contact" className="border-t border-border/60">
       <SectionHeading
-        eyebrow="09 · Contact"
+        eyebrow="07 · Contact"
         title="Let's talk."
         description="Recruiters — fastest path is email. Copy it, or open a pre-filled Gmail compose."
       />
