@@ -1,7 +1,7 @@
 "use client";
 
 import * as React from "react";
-import { motion, useInView } from "framer-motion";
+import { motion, useInView, useReducedMotion } from "framer-motion";
 import { cn } from "@/lib/utils";
 
 interface FadeInProps {
@@ -13,9 +13,23 @@ interface FadeInProps {
 
 export function FadeIn({ children, className, delay = 0, as = "div" }: FadeInProps) {
   const ref = React.useRef<HTMLDivElement>(null);
+  const shouldReduceMotion = useReducedMotion();
   const inView = useInView(ref, { once: true, margin: "-80px" });
 
   const MotionTag = motion[as] as typeof motion.div;
+
+  if (shouldReduceMotion) {
+    return (
+      <MotionTag
+        ref={ref}
+        initial={{ opacity: 1, y: 0 }}
+        animate={{ opacity: 1, y: 0 }}
+        className={cn(className)}
+      >
+        {children}
+      </MotionTag>
+    );
+  }
 
   return (
     <MotionTag

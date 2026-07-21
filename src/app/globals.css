@@ -168,6 +168,11 @@
     font-weight: 600 !important;
     letter-spacing: -0.02em;
   }
+  .bg-radial-accent {
+    background-image:
+      radial-gradient(circle at 30% 30%, var(--accent) 0%, transparent 55%),
+      radial-gradient(circle at 75% 70%, var(--accent) 0%, transparent 55%);
+  }
   .scrollbar-thin {
     scrollbar-width: thin;
     scrollbar-color: var(--border) transparent;

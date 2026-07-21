@@ -4,6 +4,7 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import { ArrowDown, FileText, Github, Linkedin, MapPin } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import Image from "next/image";
 import { PERSON, STATS } from "@/lib/portfolio/data";
 
 export function Hero() {
@@ -133,12 +134,12 @@ export function Hero() {
                   key={stat.label}
                   className="flex items-baseline gap-2 rounded-lg border border-border bg-card px-4 py-2.5"
                 >
-                  <dd className="font-serif text-2xl tracking-tight text-foreground">
+                  <dt className="font-serif text-2xl tracking-tight text-foreground">
                     {stat.value}
-                  </dd>
-                  <dt className="text-xs sm:text-sm text-muted-foreground font-medium">
-                    {stat.label}
                   </dt>
+                  <dd className="text-xs sm:text-sm text-muted-foreground font-medium">
+                    {stat.label}
+                  </dd>
                 </div>
               ))}
             </motion.dl>
@@ -161,43 +162,17 @@ export function Hero() {
 
 function ProfileCard() {
   return (
-    <div className="relative w-full max-w-sm">
-      <div className="relative aspect-[4/5] rounded-2xl border border-border bg-card overflow-hidden shadow-sm">
-        {/* Subtle paper-grain background instead of grid */}
-        <div
-          className="absolute inset-0 opacity-40"
-          aria-hidden="true"
-          style={{
-            backgroundImage:
-              "radial-gradient(circle at 25% 20%, var(--accent) 0%, transparent 45%), radial-gradient(circle at 80% 80%, var(--accent) 0%, transparent 50%)",
-          }}
-        />
-
-        {/* Initials avatar — serif, no code-editor chrome */}
-        <div className="absolute inset-0 flex flex-col items-center justify-center gap-5">
-          <div className="flex h-36 w-36 sm:h-44 sm:w-44 items-center justify-center rounded-full border border-border bg-background/60 backdrop-blur-sm">
-            <span className="font-serif text-6xl sm:text-7xl tracking-tight text-foreground">
-              {PERSON.initials}
-            </span>
-          </div>
-          <div className="flex flex-col items-center gap-1.5 px-6 text-center">
-            <p className="text-sm font-semibold tracking-tight text-foreground">
-              {PERSON.fullName}
-            </p>
-            <p className="text-xs text-muted-foreground">
-              {PERSON.role}
-            </p>
-          </div>
-        </div>
-      </div>
-
-      {/* Single status chip — no mono, no "developer vibes" */}
-      <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 sm:left-4 sm:translate-x-0 rounded-full border border-border bg-card px-4 py-2 shadow-sm">
-        <div className="flex items-center gap-2 text-xs font-medium text-foreground">
-          <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
-          Available for roles
-        </div>
-      </div>
+    <div className="relative w-full max-w-lg flex justify-center">
+      {/* Profile image - no container, blends seamlessly with background */}
+      <Image
+        src="/profile.png"
+        alt={`${PERSON.fullName}, smiling, professional headshot`}
+        width={580}
+        height={580}
+        className="h-[580px] w-auto object-contain drop-shadow-xl"
+        priority
+        sizes="(max-width: 1024px) 100vw, 580px"
+      />
     </div>
   );
 }

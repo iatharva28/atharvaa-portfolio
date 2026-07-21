@@ -1,5 +1,3 @@
-"use client";
-
 import { Section } from "@/components/site/section";
 import { SectionHeading } from "@/components/site/section-heading";
 import { FadeIn } from "@/components/site/fade-in";
@@ -10,6 +8,7 @@ import {
   CheckCircle2,
   TrendingUp,
   Github,
+  ExternalLink,
 } from "lucide-react";
 import { FEATURED_PROJECT } from "@/lib/portfolio/data";
 

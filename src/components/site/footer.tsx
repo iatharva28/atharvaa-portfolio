@@ -83,7 +83,7 @@ export function Footer() {
 
         <div className="mt-10 pt-6 border-t border-border flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
           <p className="text-xs text-muted-foreground">
-            © {year} {PERSON.fullName}. Built with Next.js, TypeScript, and Tailwind CSS.
+            © {year} {PERSON.fullName}
           </p>
           <div className="flex items-center gap-3">
             <div className="flex items-center gap-1.5">

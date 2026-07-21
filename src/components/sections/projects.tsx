@@ -1,5 +1,3 @@
-"use client";
-
 import { Section } from "@/components/site/section";
 import { SectionHeading } from "@/components/site/section-heading";
 import { FadeIn } from "@/components/site/fade-in";
@@ -35,15 +33,7 @@ function ProjectCard({ project }: { project: Project }) {
   return (
     <article className="group relative h-full flex flex-col rounded-2xl border border-border bg-card overflow-hidden transition-colors hover:border-foreground/20">
       {/* Image / placeholder — soft radial, no grid */}
-      <div className="relative aspect-[16/10] overflow-hidden border-b border-border bg-muted/40">
-        <div
-          className="absolute inset-0"
-          aria-hidden="true"
-          style={{
-            backgroundImage:
-              "radial-gradient(circle at 30% 30%, var(--accent) 0%, transparent 55%), radial-gradient(circle at 75% 70%, var(--accent) 0%, transparent 55%)",
-          }}
-        />
+      <div className="relative aspect-[16/10] overflow-hidden border-b border-border bg-muted/40 bg-radial-accent">
         <div className="absolute inset-0 flex items-center justify-center">
           <span className="font-serif text-5xl text-muted-foreground/35 tracking-tight">
             {project.title
